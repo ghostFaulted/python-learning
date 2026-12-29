@@ -1,3 +1,7 @@
-group_xp = {"Alpha": 450, "Beta": 310, "Gamma": 520}
-for group, xp in group_xp.items():
-    print(f"Group {group}: {xp}: XP")
+clicks = ["home", "shop", "home", "quest", "home", "shop"]
+page_counts = {}
+
+for page in clicks:
+    page_counts[page] = page_counts.get(page, 0) + 1
+
+print([page_counts])
